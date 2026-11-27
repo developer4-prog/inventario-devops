@@ -1,0 +1,107 @@
+[
+  {
+    "archivo": "inventario-devops/.dockerignore",
+    "bytes": 47,
+    "sha256": "c546b461d95be45852d8a138339d22aa4038c8334dcdd85f6b3a9d0c42e22425"
+  },
+  {
+    "archivo": "inventario-devops/.github/workflows/ci.yml",
+    "bytes": 1921,
+    "sha256": "2b681a2fad102f4cf25ef8c4c6132edf4e3f364a0c816292d5e797b0af83f83d"
+  },
+  {
+    "archivo": "inventario-devops/.github/workflows/promover.yml",
+    "bytes": 2161,
+    "sha256": "a9eb63189e2f5684a999d2257a1a5ceae97a3866f0ee6c60c9711c9ef47afc8e"
+  },
+  {
+    "archivo": "inventario-devops/.gitignore",
+    "bytes": 54,
+    "sha256": "1dc313e1673cdbfb2474b8ef4dd4f1994377b1189841f1d12385a52862eeff33"
+  },
+  {
+    "archivo": "inventario-devops/Dockerfile",
+    "bytes": 521,
+    "sha256": "f3db02faebf11ec81854686846f72870ba4fdc21053b2bd3715033daf55211ac"
+  },
+  {
+    "archivo": "inventario-devops/README.md",
+    "bytes": 5507,
+    "sha256": "9fe38b334722968d367e7d57a0b438bfe4f1a181902b0a84f6d196a0cd318a33"
+  },
+  {
+    "archivo": "inventario-devops/eslint.config.js",
+    "bytes": 546,
+    "sha256": "c870fc977fc123707603d85e574f3e77292e9ce3e4f54019a13fdfb15714f066"
+  },
+  {
+    "archivo": "inventario-devops/package-lock.json",
+    "bytes": 227908,
+    "sha256": "01cf597166f32c7b95b57c5a537524b06d1f89b551ccb03b6adc5364baf830cd"
+  },
+  {
+    "archivo": "inventario-devops/package.json",
+    "bytes": 897,
+    "sha256": "e2a5dde93696bc207fe7448411f1ca8229a86a002c0ba37b7fa8c9b99fe81ad9"
+  },
+  {
+    "archivo": "inventario-devops/scripts/build-image.sh",
+    "bytes": 2087,
+    "sha256": "8e91134f49bccce80b93472bf101cd19093919a21dde3f15beddf7b189468052"
+  },
+  {
+    "archivo": "inventario-devops/scripts/common.sh",
+    "bytes": 3988,
+    "sha256": "af74b2d3f8c55179dbd1842a477e3abecc237dbe2b35dba7497d427acc267be4"
+  },
+  {
+    "archivo": "inventario-devops/scripts/deploy.sh",
+    "bytes": 1758,
+    "sha256": "3ff65a11c26971e05d054f1eaa2195300cd34808dddba582f9ecd1a863d8b244"
+  },
+  {
+    "archivo": "inventario-devops/scripts/image-identity.js",
+    "bytes": 3440,
+    "sha256": "b9c77a64db4cb8581efc6b65d785bc260dd10735d661d66c082662ec2ece3c85"
+  },
+  {
+    "archivo": "inventario-devops/scripts/rollback.sh",
+    "bytes": 662,
+    "sha256": "171be1aa54b877dfc446879ad5cb0721f8df2cef5bb4df501263c4b6905f1fc8"
+  },
+  {
+    "archivo": "inventario-devops/scripts/smoke.sh",
+    "bytes": 834,
+    "sha256": "9143b66eef12ce8ac4cf3c30c7c8840d5e9f4e27f6c7386afaeeac95086b797b"
+  },
+  {
+    "archivo": "inventario-devops/scripts/validate-branch-flow.sh",
+    "bytes": 630,
+    "sha256": "463fbafd636ac38c4042e385e19d40ce60aa8a89890cc1c820f4128f77809085"
+  },
+  {
+    "archivo": "inventario-devops/scripts/validate-run.sh",
+    "bytes": 729,
+    "sha256": "9f799cc98db74873b14fba8e5b16b69b05b1bdfb45f6bc738fbe1abf9147c4be"
+  },
+  {
+    "archivo": "inventario-devops/scripts/verify-artifact.js",
+    "bytes": 2858,
+    "sha256": "e912ac1b81780f230ac3ff22b7425b5ffd5d25f322802e71a2d909ec95eb8d2d"
+  },
+  {
+    "archivo": "inventario-devops/src/app.js",
+    "bytes": 246,
+    "sha256": "a388075f012720d4f3f9f272e1e5c74e95be26ab9391df4543157aa562297c0e"
+  },
+  {
+    "archivo": "inventario-devops/src/server.js",
+    "bytes": 217,
+    "sha256": "15fec1a58a508cfbc76647d29b81012fd54f8803dec67ae8245491875ec5aac8"
+  },
+  {
+    "archivo": "inventario-devops/test/infra.test.js",
+    "bytes": 274,
+    "sha256": "0b58cdd4cc267d5543ad70374d13bfaeaae66716179f334f612effd44010832e"
+  }
+]
